@@ -1,0 +1,7 @@
+Flask
+openai
+python-docx
+pdfminer.six
+scikit-learn
+python-dotenv
+PyMuPDF
